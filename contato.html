@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Entre em contato com a Vértice Tech para conversar sobre seu projeto de tecnologia.">
+  <title>Contato | Vértice Tech</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="inner-page" data-page="contato">
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a class="logo" href="index.html"><span class="logo-mark">V</span><span>Vértice <span>Tech</span></span></a>
+      <nav class="nav" id="nav" aria-label="Menu principal">
+        <a href="index.html">Início</a><a href="sobre.html">Sobre</a><a href="servicos.html">Serviços</a><a href="projetos.html">Projetos</a><a class="active" href="contato.html">Contato</a>
+      </nav>
+      <a class="button button-small nav-button" href="contato.html">Falar conosco</a>
+      <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Início</a><span>/</span><span>Contato</span></div>
+        <div class="eyebrow">Vamos conversar</div>
+        <h1>Conte-nos sobre o seu desafio.</h1>
+        <p>Nossa equipe está pronta para entender sua necessidade e indicar o melhor caminho tecnológico.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-label">Canais diretos</div>
+          <h2>Estamos prontos para ajudar.</h2>
+          <div class="contact-list">
+            <article class="info-card"><h3>E-mail</h3><p><a href="mailto:contato@verticetech.com">contato@verticetech.com</a></p></article>
+            <article class="info-card"><h3>Telefone</h3><p><a href="tel:+551140000000">+55 11 4000-0000</a></p></article>
+            <article class="info-card"><h3>Atendimento</h3><p>Segunda a sexta<br>09:00 às 18:00</p></article>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-field"><label for="name">Nome</label><input id="name" name="name" type="text" placeholder="Seu nome" required></div>
+          <div class="form-field"><label for="email">E-mail</label><input id="email" name="email" type="email" placeholder="voce@empresa.com" required></div>
+          <div class="form-field"><label for="phone">Telefone</label><input id="phone" name="phone" type="tel" placeholder="(00) 00000-0000"></div>
+          <div class="form-field"><label for="service">Interesse</label><select id="service" name="service"><option>Desenvolvimento de software</option><option>Produto digital</option><option>Consultoria em tecnologia</option><option>Outro</option></select></div>
+          <div class="form-field full"><label for="message">Como podemos ajudar?</label><textarea id="message" name="message" placeholder="Descreva seu projeto ou desafio" required></textarea></div>
+          <button class="button" type="submit">Enviar mensagem</button>
+          <p class="form-status" id="form-status" role="status"></p>
+        </form>
+      </div>
+
+      <div class="container map-placeholder" aria-label="Localização da empresa">São Paulo — SP</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div><a class="logo footer-logo" href="index.html"><span class="logo-mark">V</span><span>Vértice <span>Tech</span></span></a><p>Estratégia, tecnologia e inovação para empresas que querem crescer.</p></div>
+      <div><strong>Empresa</strong><a href="sobre.html">Sobre nós</a><a href="projetos.html">Projetos</a><a href="contato.html">Contato</a></div>
+      <div><strong>Serviços</strong><a href="servicos.html">Software</a><a href="servicos.html">Produtos digitais</a><a href="servicos.html">Consultoria</a></div>
+      <div><strong>Contato</strong><a href="mailto:contato@verticetech.com">contato@verticetech.com</a><a href="tel:+551140000000">+55 11 4000-0000</a></div>
+    </div>
+    <div class="container footer-bottom"><span>© <span id="year"></span> Vértice Tech. Todos os direitos reservados.</span></div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
