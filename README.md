@@ -83,7 +83,7 @@ Nenhum projeto fica pronto de verdade, e esse não é exceção. Minha lista atu
 - [ ] Tirar os estilos que ficaram escritos direto no HTML e passar tudo para o CSS
 - [ ] Respeitar a preferência de quem prefere menos animação (`prefers-reduced-motion`)
 - [ ] Criar uma versão em modo escuro
-- [ ] Publicar no GitHub Pages
+- [x] Publicar no GitHub Pages
 
 ## Uma última coisa
 
