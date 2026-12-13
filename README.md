@@ -81,7 +81,7 @@ Nenhum projeto fica pronto de verdade, e esse não é exceção. Minha lista atu
 - [ ] Trocar o envio por e-mail por um serviço de formulário (como o Formspree), para a mensagem chegar mesmo se a pessoa não tiver um app de e-mail configurado
 - [ ] Validar os campos do formulário com JavaScript e mostrar mensagens de erro claras
 - [ ] Tirar os estilos que ficaram escritos direto no HTML e passar tudo para o CSS
-- [ ] Respeitar a preferência de quem prefere menos animação (`prefers-reduced-motion`)
+- [ ] Criar uma pasta para colocar todas as imagens.
 - [ ] Criar uma versão em modo escuro
 - [x] Publicar no GitHub Pages
 
