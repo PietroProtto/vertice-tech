@@ -11,16 +11,16 @@ Quando a gente está começando, é difícil ter um cliente real. Então eu me c
 ## O que tem em cada página
 
 **Início (`index.html`)**
-A primeira impressão. Tem um título grande, um painel ilustrativo feito em HTML, CSS e SVG (não é imagem, é tudo código), alguns números da empresa, os serviços em destaque, dois projetos e um convite para conversar.
+A primeira impressão. Tem um título grande, uma foto de equipe, alguns números da empresa, os serviços em destaque, dois projetos com fotos ilustrativas e um convite para conversar.
 
 **Sobre (`sobre.html`)**
-Conta a história da Vértice Tech, os princípios da empresa e alguns números.
+Conta a história da Vértice Tech, os princípios da empresa e alguns números, acompanhados por uma foto de equipe.
 
 **Serviços (`servicos.html`)**
 Detalha os três serviços (software, produtos digitais e consultoria) e mostra o processo de trabalho em quatro etapas.
 
 **Projetos (`projetos.html`)**
-Uma vitrine com quatro cases fictícios e os resultados que a empresa busca entregar.
+Uma vitrine com quatro cases fictícios ilustrados com fotos de situações relacionadas a cada projeto e os resultados que a empresa busca entregar.
 
 **Contato (`contato.html`)**
 Os canais de atendimento e um formulário. Quando a pessoa clica em enviar, o JavaScript monta um e-mail já preenchido com nome, telefone, interesse e mensagem, e abre o aplicativo de e-mail dela.
@@ -62,6 +62,13 @@ Não precisa instalar nada além disso.
 vertice-tech/
 ├── css/
 │   └── style.css
+├── images/
+│   ├── equipe-home.jpg
+│   ├── equipe-sobre.jpg
+│   ├── projeto-financeiro.jpg
+│   ├── projeto-industria.jpg
+│   ├── projeto-saas.jpg
+│   └── projeto-varejo.jpg
 ├── js/
 │   └── main.js
 ├── contato.html
@@ -77,11 +84,11 @@ vertice-tech/
 
 Nenhum projeto fica pronto de verdade, e esse não é exceção. Minha lista atual:
 
-- [ ] Adicionar fotos reais da equipe e dos projetos
+- [x] Adicionar fotos de equipe e imagens ilustrativas para os projetos
 - [ ] Trocar o envio por e-mail por um serviço de formulário (como o Formspree), para a mensagem chegar mesmo se a pessoa não tiver um app de e-mail configurado
 - [ ] Validar os campos do formulário com JavaScript e mostrar mensagens de erro claras
 - [ ] Tirar os estilos que ficaram escritos direto no HTML e passar tudo para o CSS
-- [ ] Criar uma pasta para colocar todas as imagens.
+- [x] Criar uma pasta para colocar todas as imagens.
 - [ ] Criar uma versão em modo escuro
 - [x] Publicar no GitHub Pages
 
@@ -91,4 +98,4 @@ Se você chegou até aqui, obrigado pela atenção! Se tiver alguma sugestão ou
 
 ---
 
-A Vértice Tech, seus números, clientes e projetos são fictícios e foram criados apenas para este estudo.
+A Vértice Tech, sua equipe, seus números, clientes e projetos são fictícios e foram criados apenas para este estudo. As fotografias do Unsplash são imagens de banco usadas para ilustrar essa empresa e seus cases imaginários; elas não representam funcionários ou projetos reais da Vértice Tech.
